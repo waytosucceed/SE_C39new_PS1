@@ -1,0 +1,234 @@
+{
+  "heading": "Patterns",
+  "topics": [
+    {
+      "heading": "Patterns",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "<br><img width='60%' src='./assests/images/question/1.png'><br>Which of the following shape is at the 39th position in the above given pattern?<br><img width='30%' src='./assests/images/question/2.png'>",
+    "options": [
+      { "text": "4" },
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "1" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "If the given pattern continues like this, which two shapes will be at 56th?<br><img width='60%' src='./assests/images/question/3.png'>",
+    "options": [
+      { "image": "./assests/images/option/4.png" },
+      { "image": "./assests/images/option/5.png" },
+      { "image": "./assests/images/option/6.png" },
+      { "image": "./assests/images/option/7.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the correct missing figure in the given pattern.<br><img width='60%' src='./assests/images/question/8.png'>",
+    "options": [
+      { "image": "./assests/images/option/9.png" },
+      { "image": "./assests/images/option/10.png" },
+      { "image": "./assests/images/option/11.png" },
+      { "image": "./assests/images/option/12.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "A pattern follows this repeating sequence: What are the 81st and 82nd shapes in the pattern?<br><img width='60%' src='./assests/images/question/13.png'>",
+    "options": [
+      { "image": "./assests/images/option/14.png" },
+      { "image": "./assests/images/option/15.png" },
+      { "image": "./assests/images/option/16.png" },
+      { "image": "./assests/images/option/17.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "A pattern follows this repeating sequence:<br><img width='60%' src='./assests/images/question/18.png'><br> However, every 9th shape in the sequence is replaced by a circle.<br> What are the 81st and 82nd shapes in the pattern?",
+    "options": [
+      { "image": "./assests/images/option/19.png" },
+      { "image": "./assests/images/option/20.png" },
+      { "image": "./assests/images/option/21.png" },
+      { "image": "./assests/images/option/22.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "Find the missing picture in the given pattern.<br><img width='60%' src='./assests/images/question/23.png'>",
+    "options": [
+      { "image": "./assests/images/option/24.png" },
+      { "image": "./assests/images/option/25.png" },
+      { "image": "./assests/images/option/26.png" },
+      { "image": "./assests/images/option/27.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "These shapes follow a pattern. Find the 14th shape in the pattern.<br><img width='60%' src='./assests/images/question/28.png'>",
+    "options": [
+      { "image": "./assests/images/option/29.png" },
+      { "image": "./assests/images/option/30.png" },
+      { "image": "./assests/images/option/31.png" },
+      { "image": "./assests/images/option/32.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Find the missing picture in the given pattern.<br><img width='60%' src='./assests/images/question/33.png'>",
+    "options": [
+      { "image": "./assests/images/option/34.png" },
+      { "image": "./assests/images/option/35.png" },
+      { "image": "./assests/images/option/36.png" },
+      { "image": "./assests/images/option/37.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Observe the placement of boxes in the given grid. If this pattern continues, find the grid reference of Box 12.<br><img width='40%' src='./assests/images/question/38.png'>",
+    "options": [
+      { "text": "C15" },
+      { "text": "A11" },
+      { "text": "C11" },
+      { "text": "A28" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Different shapes are placed in the grid in a particular way.<br><img width='35%' src='./assests/images/question/39.png'><br> If the placement pattern repeats after every 6 shapes. Find the position of the 15th shape.",
+    "options": [
+      { "text": "F10" },
+      { "text": "F11" },
+      { "text": "E10" },
+      { "text": "E12" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "Different shapes are placed in the grid in a particular way.<BR> Shape 1 → A1, Shape 2 → B3, Shape 3 → C5, Shape 4 → D1, Shape 5 → E3, Shape 6 → F5.<br><img width='30%' src='./assests/images/question/40.png'><br> If the placement pattern repeats after every 6 shapes, find the position of 15th shape.",
+    "options": [
+      { "text": "B14" },
+      { "text": "C17" },
+      { "text": "A17" },
+      { "text": "B17" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Observe the pattern carefully and find the number of triangles in the last row of the next Step.<br><img width='60%' src='./assests/images/question/41.png'>",
+    "options": [
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "1" },
+      { "text": "0" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Choose the figure which will continue the given pattern.<br><img width='60%' src='./assests/images/question/42.png'>",
+    "options": [
+      { "image": "./assests/images/option/43.png" },
+      { "image": "./assests/images/option/44.png" },
+      { "image": "./assests/images/option/45.png" },
+      { "image": "./assests/images/option/46.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "A shape pattern follows this order:<br><img width='60%' src='./assests/images/question/47.png'><br> However, every 7th shape is skipped, and instead, the last shape before it is repeated. What are the 45th and 46th shapes in the pattern?",
+    "options": [
+      { "image": "./assests/images/option/48.png" },
+      { "image": "./assests/images/option/49.png" },
+      { "image": "./assests/images/option/50.png" },
+      { "image": "./assests/images/option/51.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "These shapes follow a pattern. Find the 29th shape in the pattern.<br><img width='60%' src='./assests/images/question/52.png'>",
+    "options": [
+      { "image": "./assests/images/option/53.png" },
+      { "image": "./assests/images/option/54.png" },
+      { "image": "./assests/images/option/55.png" },
+      { "image": "./assests/images/option/56.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "<br><img width='60%' src='./assests/images/question/57.png'><br>Which of the following shape is at the 42th position in the above given pattern?<br><img width='30%' src='./assests/images/question/58.png'>",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Find the shape at 78th position in the given pattern.<br><img width='60%' src='./assests/images/question/59.png'>",
+    "options": [
+      { "image": "./assests/images/option/60.png" },
+      { "image": "./assests/images/option/61.png" },
+      { "image": "./assests/images/option/62.png" },
+      { "image": "./assests/images/option/63.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Observe the placement of boxes in the given grid. If this pattern continues, find the grid reference of Box 21.<br><img width='40%' src='./assests/images/question/65.png'>",
+    "options": [
+      { "text": "C27" },
+      { "text": "A28" },
+      { "text": "C22" },
+      { "text": "A22" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Different shapes are placed in the grid in a particular way.<br><img width='40%' src='./assests/images/question/64.png'><br> If the placement pattern repeats after every 6 shapes. Find the position of the 16th shape.",
+    "options": [
+      { "text": "F10" },
+      { "text": "F11" },
+      { "text": "E10" },
+      { "text": "E11" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Find the number of triangles in Step 13, if the given pattern continues like this.<br><img width='60%' src='./assests/images/question/66.png'>",
+    "options": [
+      { "text": "11" },
+      { "text": "13" },
+      { "text": "15" },
+      { "text": "9" }
+    ],
+    "answer": 1
+  }
+]
+
+      
+      
+       
+    }
+  ]
+}
